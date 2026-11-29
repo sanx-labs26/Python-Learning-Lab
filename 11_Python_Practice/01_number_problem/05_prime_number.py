@@ -1,0 +1,18 @@
+# Prime Number Problem
+
+number = int(input("Enter a Number:"))
+
+if number <= 1:
+    print("Not a Prime Number")
+else:
+    is_prime = True
+
+    for i in range(2,number):
+        if number %i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print("Prime Number")
+    else:
+        print("Not a Prime Number")
