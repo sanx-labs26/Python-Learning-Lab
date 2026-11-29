@@ -17,7 +17,7 @@ class BankAccount:
             self.balance -= amount
 
     def display_balance(self):
-        print("Balance:",self.balance)
+        print("Remaning Balance:",self.balance)
 
 account = BankAccount(5000)
 

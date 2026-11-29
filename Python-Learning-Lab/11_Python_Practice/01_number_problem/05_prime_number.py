@@ -1,6 +1,6 @@
 # Prime Number Problem
 
-number = int(input("Enter a Number"))
+number = int(input("Enter a Number:"))
 
 if number <= 1:
     print("Not a Prime Number")
